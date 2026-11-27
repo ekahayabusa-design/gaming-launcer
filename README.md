@@ -1,0 +1,2 @@
+# gaming-launcer
+for mediatek
